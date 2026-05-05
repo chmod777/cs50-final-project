@@ -1,0 +1,10 @@
+# Terraform
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# FRR auto-generated
+frr/**/*.apk-new
+frr/**/support_bundle_commands.conf
+frr/**/vtysh.conf
