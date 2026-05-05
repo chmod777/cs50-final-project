@@ -4,7 +4,7 @@
 
 #### Description:
 
-This project is the CS50x 2026 final project by **[YOUR NAME]** (GitHub: **[YOUR GITHUB]** / edX: **[YOUR EDX USERNAME]**), from **[YOUR CITY, FRANCE]**.
+This project is the CS50x 2026 final project by **[Hassen SIAD]** (GitHub: **[https://github.com/chmod777]** / edX: **[hassensiad]**), from **[Nice, FRANCE]**.
 
 It demonstrates that a real network infrastructure using dynamic routing can be fully deployed, validated, and destroyed using Infrastructure as Code, leveraging Docker containers to overcome hardware virtualization constraints on Apple Silicon ARM64.
 
