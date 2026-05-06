@@ -1,6 +1,6 @@
 # Reproducible Network Lab as Code
 
-#### Video Demo: <URL HERE>
+#### Video Demo: [<URL HERE>](https://youtu.be/AYrOC-2A8aE)
 
 #### Description:
 
